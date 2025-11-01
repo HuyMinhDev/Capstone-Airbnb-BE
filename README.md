@@ -55,28 +55,40 @@ $ npm run test:e2e
 $ npm run test:cov
 ```
 
-## Link Youtube: [tại đây](https://www.youtube.com/watch?v=OQQucy4b3dY)
+## Link Youtube: [tại đây](https://youtu.be/HdK7nWiDGQ8)
 
-## link Deploy FE: [tại đây](https://capstone-express-orm-fe.vercel.app/) (điều kiện chạy được BE mới lấy được data để render cho FE)
+## link Deploy FE: [tại đây](https://capstone-airbnb-fe.vercel.app/) (điều kiện chạy được BE mới lấy được data để render cho FE)
 
 ## API: đã có giải thích chức năng và demo trong video youtube
 
 ### Auth:
 
-![Alt text](image/README/image.png)
+![Alt text](image/READMENEW/Auths.jpg)
 
-### Images:
+### User:
 
-![Alt text](image/README/images.jpg)
-
-### Users:
-
-![Alt text](image/README/Users.jpg)
-
-### Comment:
-
-![Alt text](image/README/Comment.jpg)
+![Alt text](image/READMENEW/Users.jpg)
 
 ### File:
 
-![Alt text](image/README/File.jpg)
+![Alt text](image/READMENEW/File.jpg)
+
+### Location:
+
+![Alt text](image/READMENEW/Locations.jpg)
+
+### Room:
+
+![Alt text](image/READMENEW/Rooms.jpg)
+
+### Comments:
+
+![Alt text](image/READMENEW/Comments.jpg)
+
+### Favorite:
+
+![Alt text](image/READMENEW/Favorites.jpg)
+
+### Booking:
+
+![Alt text](image/READMENEW/Bookings.jpg)
