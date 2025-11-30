@@ -14,6 +14,7 @@ import { RoomModule } from './modules/modules-api/room/room.module';
 import { CommentModule } from './modules/modules-api/comment/comment.module';
 import { FavoriteModule } from './modules/modules-api/favorite/favorite.module';
 import { BookingModule } from './modules/modules-api/booking/booking.module';
+import { HealthModule } from './modules/modules-api/health/health.module';
 
 @Module({
   imports: [
@@ -29,6 +30,7 @@ import { BookingModule } from './modules/modules-api/booking/booking.module';
     CommentModule,
     FavoriteModule,
     BookingModule,
+    HealthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
